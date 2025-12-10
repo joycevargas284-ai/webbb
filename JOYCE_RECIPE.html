@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Graham Balls</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --brown-dark: #5A3825;
+      --brown-light: #C89B7B;
+      --cream-bg: #FFF5E4;
+      --accent-pink: #FFB6B9;
+      --accent-rose: #FF9A8B;
+      --white: #FFFFFF;
+    }
+
+    body {
+      font-family: 'Quicksand', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: var(--cream-bg);
+      color: var(--brown-dark);
+      background-image: url('https://images.unsplash.com/photo-1611765083444-dc2bdbf8d3f4?auto=format&fit=crop&w=1200&q=80');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+    }
+
+    .container {
+      max-width: 850px;
+      background-color: var(--white);
+      margin: 60px auto;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    h1 {
+      text-align: center;
+      color: var(--accent-rose);
+      font-weight: 700;
+      margin-bottom: 10px;
+      font-size: 2.2em;
+      letter-spacing: 1px;
+    }
+
+    .intro {
+      text-align: center;
+      font-style: italic;
+      margin-bottom: 25px;
+      color: var(--brown-dark);
+    }
+
+    .recipe-image {
+      display: block;
+      margin: 0 auto 25px;
+      width: 80%;
+      border-radius: 15px;
+      box-shadow: 0 3px 15px rgba(0, 0, 0, 0.25);
+    }
+
+    h2 {
+      color: var(--accent-rose);
+      border-left: 5px solid var(--accent-pink);
+      padding-left: 10px;
+      margin-top: 30px;
+      font-weight: 600;
+    }
+
+    ul, ol {
+      line-height: 1.8;
+      font-size: 16px;
+      margin-left: 25px;
+    }
+
+    li {
+      background-color: #FFF0EB;
+      margin: 6px 0;
+      padding: 8px 12px;
+      border-radius: 10px;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    li:hover {
+      background-color: var(--accent-pink);
+      transform: scale(1.02);
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 40px;
+      font-style: italic;
+      color: var(--white);
+      background: linear-gradient(90deg, var(--accent-rose), var(--accent-pink));
+      padding: 20px 0;
+      border-radius: 0 0 20px 20px;
+      letter-spacing: 0.5px;
+      font-weight: 500;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Graham Balls</h1>
+    <p class="intro">Sweet, soft, and chocolatey — a perfect no-bake treat for everyone!</p>
+    
+    <img src="graham.jpg" alt="Graham Balls" class="recipe-image">
+
+    <div class="ingredients">
+      <h2>Ingredients:</h2>
+      <ul>
+        <li>2 cups crushed graham crackers</li>
+        <li>1 can (300 ml) condensed milk</li>
+        <li>1/2 cup powdered milk (optional, for extra creaminess)</li>
+        <li>Marshmallows (mini or regular, for filling)</li>
+        <li>Chocolate sprinkles or crushed nuts (for coating)</li>
+      </ul>
+    </div>
+
+    <div class="instructions">
+      <h2>Instructions:</h2>
+      <ol>
+        <li>In a large bowl, combine crushed graham crackers, powdered milk, and condensed milk.</li>
+        <li>Mix until it forms a soft, sticky dough-like texture.</li>
+        <li>Take a small amount of mixture, flatten it, and place a marshmallow in the center.</li>
+        <li>Roll into a ball, covering the marshmallow completely.</li>
+        <li>Roll each ball in chocolate sprinkles or crushed nuts to coat evenly.</li>
+        <li>Refrigerate for 30 minutes to set. Serve chilled and enjoy!</li>
+      </ol>
+    </div>
+
+    <p class="footer"> Happiness rolled into every bite — Enjoy your Graham Balls! 🍪</p>
+  </div>
+</body>
+</html>

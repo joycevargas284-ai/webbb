@@ -1,0 +1,235 @@
+<html >
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Milktea Order Form</title>
+  <style>
+    body {
+       margin: 0;
+      height: 110vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-image: url('background.jpg'); */ Replace with your milktea background image */
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      font-family: Arial, sans-serif;
+      background-color: #E0BBE4; /* Light purple background */
+    }
+
+    .browser-frame {
+      border: 3px solid #7B68EE; /* Medium purple border */
+      border-radius: 6px;
+      width: 55%;
+      max-width: 540px;
+      height: 790px;
+      box-shadow: 0 5px 10px rgba(123, 104, 238, 0.4); /* Purple shadow */
+    }
+
+    .browser-header {
+      display: flex;
+      align-items: center;
+      background-color: #D8BFD8; /* Light purple header */
+      padding: 6px 10px;
+      border-bottom: 3px solid #7B68EE; /* Medium purple border */
+      justify-content: space-between;
+    }
+
+    .browser-header span {
+      font-weight: bold;
+      font-size: 15px;
+      color: #4B0082; /* Dark purple text */
+    }
+
+   
+    .form-container {
+  background-color: rgba(224, 191, 228, 0.85); /* Light purple with 85% opacity */
+  padding: 30px;
+  border-radius: 12px;
+  width: 480px; /* adjust width as needed */
+  box-shadow: 0 0 15px rgba(123, 104, 238, 0.3); /* Purple shadow */
+}
+
+    .form-left {
+      width: 60%;
+    }
+
+    .milktea-image {
+      width: 35%;
+      text-align: center;
+    }
+
+    .milktea-image img {
+      width: 120px;
+      height: auto;
+    }
+
+    h1 {
+      font-size: 20px;
+      margin-bottom: 10px;
+      text-align: left;
+      color: #4B0082; /* Dark purple text */
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+ .logo {
+      position: absolute;
+      top: 20px;
+      right: 200px;
+      width: 240px; /* adjust logo size */
+      height: auto;
+ }
+    label {
+      font-weight: bold;
+      margin-top: 6px;
+      margin-bottom: 4px;
+      font-size: 13px;
+      color: #4B0082; /* Dark purple text */
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="number"],
+    input[type="date"],
+    input[type="password"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 5px;
+      border: 2px solid #7B68EE; /* Medium purple border */
+      border-radius: 4px;
+      font-size: 12px;
+    }
+
+    .radio-group,
+    .checkbox-group {
+      margin-top: 5px;
+      margin-bottom: 8px;
+      font-size: 13px;
+    }
+
+    .radio-group input,
+    .checkbox-group input {
+      margin-right: 3px;
+    }
+
+    textarea {
+      height: 55px;
+      resize: none;
+    }
+
+    button {
+      background-color: white;
+      color: #4B0082; /* Dark purple text */
+      border: 2px solid #7B68EE; /* Medium purple border */
+      padding: 6px;
+      font-size: 13px;
+      cursor: pointer;
+      margin-top: 10px;
+      border-radius: 4px;
+      width: 50%;
+      align-self: center;
+    }
+
+    button:hover {
+      background-color: #D8BFD8; /* Light purple hover */
+    }
+
+    .flavors {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .flavor-option {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 3px;
+      font-size: 13px;
+    }
+
+    .flavor-option select {
+      width: 45px;
+      font-size: 12px;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="browser-frame">
+   
+    <div class="form-container">
+        <h1>Milktea Order Form</h1>
+        <form>
+          <label for="fname">First Name:</label>
+          <input type="text" id="fname" name="fname" required>
+
+          <label for="lname">Last Name:</label>
+          <input type="text" id="lname" name="lname" required>
+
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="contact">Contact Number:</label>
+          <input type="text" id="contact" name="contact" required>
+
+          <label for="delivery">Preferred Delivery Date:</label>
+          <input type="date" id="delivery" name="delivery">
+
+          <label>Size:</label>
+          <div class="radio-group">
+            <input type="radio" id="small" name="size" value="Small">
+            <label for="small">Small</label>
+            <input type="radio" id="medium" name="size" value="Medium">
+            <label for="medium">Medium</label>
+            <input type="radio" id="large" name="size" value="Large">
+            <label for="large">Large</label>
+          </div>
+
+          <label>Flavor:</label>
+          <div class="flavors">
+            <div class="flavor-option">
+              <label><input type="checkbox" name="flavor" value="Classic"> Classic Milktea (₱80)</label>
+              <select name="classic_qty">
+                <option>1</option><option>2</option><option>3</option>
+              </select>
+            </div>
+            <div class="flavor-option">
+              <label><input type="checkbox" name="flavor" value="Okinawa"> Okinawa Milktea (₱90)</label>
+              <select name="okinawa_qty">
+                <option>1</option><option>2</option><option>3</option>
+              </select>
+            </div>
+            <div class="flavor-option">
+              <label><input type="checkbox" name="flavor" value="Wintermelon"> Wintermelon Milktea (₱85)</label>
+              <select name="wintermelon_qty">
+                <option>1</option><option>2</option><option>3</option>
+              </select>
+            </div>
+          </div>
+
+          <label for="ccnum">Credit Card Number:</label>
+          <input type="text" id="ccnum" name="ccnum">
+
+          <label for="pin">PIN:</label>
+          <input type="password" id="pin" name="pin">
+
+          <label for="note">Additional Note:</label>
+          <textarea id="note" name="note"></textarea>
+
+          <button type="submit">Submit Order</button>
+        </form>
+      </div>
+
+      <div class="milktea-image">
+              </div>
+    </div>
+  </div>
+</body>
+</html>
+
+
